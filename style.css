@@ -77,3 +77,35 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+.info {
+  padding: 64px 200px 96px;
+  text-align: center;
+  background-color: #3882F6;
+}
+
+.info h2 {
+  color: #ffffff;
+  font-size: 36px;
+  font: 'Roboto', sans-serif;
+  font-weight: 900;
+  margin: 0 0 16px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 32px;
+}
+
+.card {
+  width: 160px;
+  font-weight: 700;
+}
+
+.card-image {
+  height: 160px;
+  border: 2px solid #a3a5a9;
+  border-radius: 12px;
+}
