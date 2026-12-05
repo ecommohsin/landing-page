@@ -109,3 +109,16 @@ body {
   border: 2px solid #a3a5a9;
   border-radius: 12px;
 }
+
+.quote {
+  padding: 200px 200px 200px;
+  text-align: center;
+  background-color: #1F2937;
+}
+
+.quote blockquote {
+  font-size: 48px;
+  font-weight: 900;
+  color: #ffffff;
+  margin: 0;
+}
