@@ -122,3 +122,24 @@ body {
   color: #ffffff;
   margin: 0;
 }
+
+.contact {
+  padding: 64px 200px 96px;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 200px;
+  margin: 24px auto 0;
+}
+
+.footer {
+  background-color: #1F2937;
+  color: #E5E7EB;
+  text-align: center;
+  padding: 2px 200px;
+  font-size: 7px;
+}
